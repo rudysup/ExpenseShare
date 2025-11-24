@@ -17,3 +17,4 @@ C:\Projects\ExpenseShare\src\ExpenseShare.Infrastructure\obj\Debug\net8.0\Expens
 C:\Projects\ExpenseShare\src\ExpenseShare.Infrastructure\obj\Debug\net8.0\ExpenseS.029803DD.Up2Date
 C:\Projects\ExpenseShare\src\ExpenseShare.Infrastructure\bin\Debug\net8.0\ExpenseShare.Infrastructure.runtimeconfig.json
 C:\Projects\ExpenseShare\src\ExpenseShare.Infrastructure\obj\Debug\net8.0\ExpenseShare.Infrastructure.genruntimeconfig.cache
+C:\Projects\ExpenseShare\src\ExpenseShare.Infrastructure\obj\Debug\net8.0\ExpenseShare.Infrastructure.sourcelink.json

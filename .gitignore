@@ -1,0 +1,32 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# LocalDB
+ExpenseShare.mdf
+ExpenseShare_log.ldf
+
+# Node
+node_modules/
+dist/
+. angular-cache
+npm-debug.log*
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# Logs
+logs
+*.log
+
+# Environment
+.env
+
+# Docker
+.dockerignore

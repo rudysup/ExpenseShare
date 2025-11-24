@@ -92,3 +92,4 @@ C:\Projects\ExpenseShare\src\ExpenseShare.Api\bin\Debug\net8.0\runtimes\win\lib\
 C:\Projects\ExpenseShare\src\ExpenseShare.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\Projects\ExpenseShare\src\ExpenseShare.Api\obj\Debug\net8.0\ExpenseShare.Api.MvcApplicationPartsAssemblyInfo.cs
 C:\Projects\ExpenseShare\src\ExpenseShare.Api\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Projects\ExpenseShare\src\ExpenseShare.Api\obj\Debug\net8.0\ExpenseShare.Api.sourcelink.json

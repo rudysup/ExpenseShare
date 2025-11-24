@@ -49,7 +49,10 @@
       <ul class="list-group">
         <li *ngFor="let e of expenses" class="list-group-item py-3">
           <strong>{{ e.title }}</strong> – ${{ e.amount }}
-          <br><small class="text-muted">by {{ e.paidByUserName }} • {{ e.createdAt | date:'medium' }}</small>
+          <br>
+          <small class="text-muted">
+            by {{ e.paidByUserName }} • {{ e.createdAt | date:'d MMM yyyy, h:mm a' }}
+          </small>
         </li>
       </ul>
     </div>

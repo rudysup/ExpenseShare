@@ -1,7 +1,7 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { HttpClientModule, HttpClient } from '@angular/common/http';
+import { HttpClient } from '@angular/common/http';
 
 interface Expense {
   id: string;
@@ -14,46 +14,47 @@ interface Expense {
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CommonModule, FormsModule, HttpClientModule],
+  imports: [CommonModule, FormsModule],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })
 export class AppComponent implements OnInit {
   expenses: Expense[] = [];
   newExpense = { title: '', amount: 0, paidByUserName: 'Me' };
+  private apiUrl = 'http://localhost:5000/api/expenses';
 
-  constructor(private http: HttpClient) {}
+  constructor(private http: HttpClient, private cdr: ChangeDetectorRef) {}
 
   ngOnInit(): void {
-    this.load(); // ← This loads real data from DB on start
+    this.loadExpenses();
   }
 
-  load(): void {
-    this.http.get<Expense[]>('http://localhost:5000/api/expenses')
-      .subscribe(data => this.expenses = data);
+  loadExpenses(): void {
+    this.http.get<Expense[]>(this.apiUrl).subscribe({
+      next: (data) => {
+        this.expenses = data;
+        console.log('LOADED ON STARTUP:', data.length, 'expenses');
+        this.cdr.detectChanges();  // THIS LINE FIXES THE ZERO LIST
+      },
+      error: (err) => console.error('LOAD ERROR:', err)
+    });
   }
 
   add(): void {
-    if (!this.newExpense.title.trim() || this.newExpense.amount <= 0) {
-      return; // Silently do nothing if invalid
-    }
+    if (!this.newExpense.title.trim() || this.newExpense.amount <= 0) return;
 
     const payload = {
       title: this.newExpense.title.trim(),
-      amount: Number(this.newExpense.amount),
+      amount: +this.newExpense.amount,
       paidByUserId: '00000000-0000-0000-0000-000000000001',
       paidByUserName: this.newExpense.paidByUserName || 'Me'
     };
 
-    this.http.post('http://localhost:5000/api/expenses', payload)
-      .subscribe({
-        next: () => {
-          this.newExpense = { title: '', amount: 0, paidByUserName: 'Me' };
-          this.load(); // Refresh list from DB
-        },
-        error: () => {
-          alert('Save failed – check API is running');
-        }
-      });
+    this.http.post(this.apiUrl, payload).subscribe({
+      next: () => {
+        this.newExpense = { title: '', amount: 0, paidByUserName: 'Me' };
+        this.loadExpenses();
+      }
+    });
   }
 }

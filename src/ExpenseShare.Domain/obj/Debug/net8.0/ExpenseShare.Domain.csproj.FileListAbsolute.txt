@@ -9,3 +9,4 @@ C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ExpenseShare.D
 C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\refint\ExpenseShare.Domain.dll
 C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ExpenseShare.Domain.pdb
 C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ref\ExpenseShare.Domain.dll
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ExpenseShare.Domain.sourcelink.json

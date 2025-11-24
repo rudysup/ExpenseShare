@@ -13,3 +13,4 @@ C:\Projects\ExpenseShare\src\ExpenseShare.Application\bin\Debug\net8.0\ExpenseSh
 C:\Projects\ExpenseShare\src\ExpenseShare.Application\bin\Debug\net8.0\ExpenseShare.Domain.pdb
 C:\Projects\ExpenseShare\src\ExpenseShare.Application\obj\Debug\net8.0\ExpenseShare.Application.csproj.AssemblyReference.cache
 C:\Projects\ExpenseShare\src\ExpenseShare.Application\obj\Debug\net8.0\ExpenseS.989AC959.Up2Date
+C:\Projects\ExpenseShare\src\ExpenseShare.Application\obj\Debug\net8.0\ExpenseShare.Application.sourcelink.json
