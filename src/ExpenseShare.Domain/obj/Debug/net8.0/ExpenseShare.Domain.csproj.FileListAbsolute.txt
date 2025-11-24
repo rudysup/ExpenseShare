@@ -1,0 +1,11 @@
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\bin\Debug\net8.0\ExpenseShare.Domain.deps.json
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\bin\Debug\net8.0\ExpenseShare.Domain.dll
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\bin\Debug\net8.0\ExpenseShare.Domain.pdb
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ExpenseShare.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ExpenseShare.Domain.AssemblyInfoInputs.cache
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ExpenseShare.Domain.AssemblyInfo.cs
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ExpenseShare.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ExpenseShare.Domain.dll
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\refint\ExpenseShare.Domain.dll
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ExpenseShare.Domain.pdb
+C:\Projects\ExpenseShare\src\ExpenseShare.Domain\obj\Debug\net8.0\ref\ExpenseShare.Domain.dll

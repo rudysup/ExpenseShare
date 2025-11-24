@@ -1,0 +1,57 @@
+<div class="container py-5">
+  <h1 class="text-center mb-5 text-primary fw-bold">ExpenseShare – Day 1 Complete!</h1>
+
+  <div class="row g-5">
+    <div class="col-lg-5">
+      <div class="card shadow-lg border-0">
+        <div class="card-body p-4">
+          <h3 class="mb-4">Add New Expense</h3>
+
+          <!-- THIS FORM NEVER SUBMITS TO BROWSER — NO POPUP EVER -->
+          <form (ngSubmit)="add(); $event.preventDefault()" novalidate>
+            <div class="mb-3">
+              <input [(ngModel)]="newExpense.title" name="title"
+                     class="form-control form-control-lg"
+                     placeholder="Title (e.g. Uber Eat)" required />
+            </div>
+
+            <div class="mb-3">
+              <input [(ngModel)]="newExpense.amount" name="amount"
+                     type="number" step="0.01" min="0.01"
+                     class="form-control form-control-lg"
+                     placeholder="Amount" required />
+            </div>
+
+            <div class="mb-4">
+              <input [(ngModel)]="newExpense.paidByUserName" name="paidByUserName"
+                     class="form-control form-control-lg"
+                     placeholder="Paid by" />
+            </div>
+
+            <!-- type="button" → 100% prevents browser submit -->
+            <button type="button" (click)="add()"
+                    class="btn btn-success btn-lg w-100"
+                    [disabled]="!newExpense.title.trim() || newExpense.amount <= 0">
+              Add Expense
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-7">
+      <h2>Expenses ({{ expenses.length }})</h2>
+
+      <div *ngIf="expenses.length === 0" class="alert alert-info">
+        No expenses yet – add one!
+      </div>
+
+      <ul class="list-group">
+        <li *ngFor="let e of expenses" class="list-group-item py-3">
+          <strong>{{ e.title }}</strong> – ${{ e.amount }}
+          <br><small class="text-muted">by {{ e.paidByUserName }} • {{ e.createdAt | date:'medium' }}</small>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
